@@ -1,5 +1,7 @@
 ﻿//My Profile
-
+using System;
+class program{
+    static void Main(){
 Console.WriteLine("Enter your profile details:");
 
 Console.WriteLine("Enter your name:");
@@ -15,3 +17,5 @@ Console.WriteLine("====MY PROFILE====");
 Console.WriteLine("My Name is "+name);
 Console.WriteLine("I'm "+Age+" years old.");
 Console.WriteLine("I'm from Dept. of "+dept+".");
+    }
+}

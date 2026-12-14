@@ -2,16 +2,20 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "build",
+      "label": "Run active C# file",
       "type": "process",
-      "command": "${env:ProgramFiles}\\dotnet\\dotnet.exe",
-      "args": [
-        "build",
-        "${workspaceFolder}\\Day1.csproj"
-      ],
-      "problemMatcher": "$msCompile",
+      "command": "dotnet",
+      "args": ["run", "--file", "${file}"],
+      "options": {
+        "cwd": "${fileDirname}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      },
       "group": {
-        "kind": "build",
+        "kind": "test",
         "isDefault": true
       }
     }

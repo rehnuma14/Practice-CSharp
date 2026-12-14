@@ -1,0 +1,6 @@
+{
+  "code-runner.saveFileBeforeRun": true,
+  "dotnet.projects.enableFileBasedPrograms": true,
+  "dotnet.projects.enableFileBasedProgramsWhenAmbiguous": true,
+  "dotnet.fileBasedApps.enableAutomaticDiscovery": true
+}
