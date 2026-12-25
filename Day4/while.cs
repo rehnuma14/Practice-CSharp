@@ -12,6 +12,11 @@ namespace Prog
                 Console.WriteLine(n);
                 n--;
             }
+            int i=0;
+            while(i<=n){
+                Console.WriteLine();
+                n+=2;
+            }
         }
     }
 }
