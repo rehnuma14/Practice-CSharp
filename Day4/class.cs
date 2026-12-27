@@ -1,4 +1,5 @@
 using System.ComponentModel.DataAnnotations;
+using System.Dynamic;
 using System.Security.Cryptography.X509Certificates;
 
 class Person
@@ -31,6 +32,54 @@ class Person
 }
 
 
+
+
+
+
+class Student : Person
+{
+    public int ID{get; set;}
+
+    public Student() : base()
+    {
+    }
+
+    public Student(string name, int age, int id): base(name, age)
+    {
+        Name=name;
+        Age= age;
+        ID=id;
+    }
+
+    public Student (Student s): base()
+    {
+        ID=s.ID;
+    }
+
+    public void display()
+    {
+        Console.WriteLine("Name:" + Name + ", Age:" + Age + ", ID:" + ID);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 class Prog
 {
    static void Main()
@@ -44,5 +93,19 @@ class Prog
     p1.display();
     p2.display();
     p3.display();
+
+
+    Student s1=new Student();
+
+    Student s2=new Student("Bob",22,1123);
+
+    Student s3=new Student(s2);
+
+
+    s1.display();
+    s2.display();
+    s3.display();
+
+
 }
 }
