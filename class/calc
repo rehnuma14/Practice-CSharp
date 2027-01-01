@@ -19,3 +19,18 @@ class calc{
         return a+b+c;
     }
 };
+
+class Prog
+{
+   
+    static void Main(string [] args)
+    {
+        calc cal=new calc();
+        Console.WriteLine ("Add of 4,5="+cal.add(4,5));
+        Console.WriteLine ("Add of 4,5,6="+cal.add(4,5,6));
+        Console.WriteLine ("Add of 4.5,5.5="+cal.add(4.5,5.5));
+        Console.WriteLine ("Add of 4.5,5.5,6.5="+cal.add(4.5,5.5,6.5));
+
+    }
+    
+}
